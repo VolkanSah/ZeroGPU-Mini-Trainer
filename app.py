@@ -1,6 +1,6 @@
 # Source https://github.com/VolkanSah/ZeroGPU-Mini-Trainer/
 # Working Demo ( till yet) : https://huggingface.co/spaces/Alibrown/ZeroGPU-Mini-Trainer
-# License: AGPL Version 3! Free for Humanity! 
+# License: MIT
 # Cheap AI traning :D Fuck off :D 
 import math
 import os
